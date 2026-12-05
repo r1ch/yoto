@@ -1,0 +1,128 @@
+friday-night-comedy:
+  checked: '2026-12-05T02:42:48+00:00'
+  episodes:
+  - bytes: 13410093
+    date: '2026-12-04T00:00:00Z'
+    file: media/friday-night-comedy/13a363868b64.mp3
+    id: urn:bbc:podcast:p0prh0gw
+    seconds: 1676
+    title: The Naked Week 5. This week's The Naked Week has been replaced by a repeat
+      of Grand Designs
+  - bytes: 13349997
+    date: '2026-11-27T00:00:00Z'
+    file: media/friday-night-comedy/1d2deeade28c.mp3
+    id: urn:bbc:podcast:p0pq7t8y
+    seconds: 1668
+    title: The Naked Week 4. Brejoining the Brexit Brouhaha
+  - bytes: 13431213
+    date: '2026-11-20T00:00:00Z'
+    file: media/friday-night-comedy/920d4b5284cb.mp3
+    id: urn:bbc:podcast:p0pp1bhl
+    seconds: 1678
+    title: The Naked Week 3. Milburn's Mines and a Shenzhen Shindig
+no-such-thing-as-a-fish:
+  checked: '2026-12-05T02:42:50+00:00'
+  episodes:
+  - bytes: 26738146
+    date: '2026-12-03T23:55:00+00:00'
+    file: media/no-such-thing-as-a-fish/69e7dcd9da53.mp3
+    id: audioboom-01a23d11-ec98-7827-8f31-067c671490cf
+    seconds: 3342
+    title: No Such Thing As A Naughty Swimming Train
+  - bytes: 15664318
+    date: '2026-11-29T23:58:00+00:00'
+    file: media/no-such-thing-as-a-fish/1b6a86259d5a.mp3
+    id: audioboom-01a21d7f-6f67-7026-9718-88943591f7d7
+    seconds: 1957
+    title: 'Little Fish: Mount Keverest'
+  - bytes: 28907773
+    date: '2026-11-26T23:55:00+00:00'
+    file: media/no-such-thing-as-a-fish/31bed130d47a.mp3
+    id: audioboom-01a218d7-4645-70cb-a4c5-5a3c426cf5e2
+    seconds: 3613
+    title: No Such Thing As Mummery Mia
+private-eye:
+  checked: '2026-12-05T02:42:50+00:00'
+  episodes:
+  - bytes: 16171929
+    date: '2026-11-24T14:08:36+00:00'
+    file: media/private-eye/3360d7deaf48.mp3
+    id: audioboom-01a20de3-179e-7aaa-a4a2-c7f3cdc0668a
+    seconds: 2021
+    title: '196: Stephen Miller: The ICE Man Cometh'
+  - bytes: 18065702
+    date: '2026-11-10T16:31:34+00:00'
+    file: media/private-eye/e58a19f7363e.mp3
+    id: audioboom-01a1c64c-f52d-727c-a788-d253e645e2ff
+    seconds: 2258
+    title: '195: Branded'
+  - bytes: 21556079
+    date: '2026-10-27T16:46:27+00:00'
+    file: media/private-eye/551c3b4435ef.mp3
+    id: audioboom-01a17e41-8b8e-7095-8b78-8507843452dc
+    seconds: 2694
+    title: '194: Hot Cheeks and Cheesecake'
+strong-message-here:
+  checked: '2026-12-05T02:42:48+00:00'
+  episodes:
+  - bytes: 19810797
+    date: '2026-12-03T00:00:00Z'
+    file: media/strong-message-here/b51352b3ffbf.mp3
+    id: urn:bbc:podcast:m0034z6p
+    seconds: 2476
+    title: If It Ain't Broke (with Geoff Norcott)
+  - bytes: 15686061
+    date: '2026-11-26T00:00:00Z'
+    file: media/strong-message-here/f861e03a928e.mp3
+    id: urn:bbc:podcast:m0034mg8
+    seconds: 1960
+    title: He's My Friend! (with Stewart Lee and Cody Dahler)
+  - bytes: 12592557
+    date: '2026-11-19T00:00:00Z'
+    file: media/strong-message-here/cbd4381b54c9.mp3
+    id: urn:bbc:podcast:m00349s8
+    seconds: 1574
+    title: Hiding in Plain Sight (with Natalie Haynes and Ayesha Hazarika)
+the-bugle:
+  checked: '2026-12-05T02:42:49+00:00'
+  episodes:
+  - bytes: 27000207
+    date: '2026-12-02T14:00:00+00:00'
+    file: media/the-bugle/26dbd30385c7.mp3
+    id: 6b100e1ac9423c726810578c
+    seconds: 3374
+    title: The Longest Sentence in Bugle History! (400 episodes and still breaking
+      new records)
+  - bytes: 22171524
+    date: '2026-11-26T12:00:00+00:00'
+    file: media/the-bugle/6a35ef3b5283.mp3
+    id: 6b077569e1f92a03aaf00446
+    seconds: 2771
+    title: With Friends like Putin who Needs Enemies?
+  - bytes: 24906649
+    date: '2026-11-18T16:00:00+00:00'
+    file: media/the-bugle/f426c5267751.mp3
+    id: 6afdbe4a21fa6314af3a76b5
+    seconds: 3113
+    title: Functioning Planet or Total F*cking Chaos?
+the-rest-is-politics-us:
+  checked: '2026-12-05T02:42:51+00:00'
+  episodes:
+  - bytes: 14857657
+    date: '2026-12-03T20:05:00+00:00'
+    file: media/the-rest-is-politics-us/be031f28386c.mp3
+    id: 7ce92210-ef39-11f1-9a83-3bebae125eae
+    seconds: 1857
+    title: '248. The Epstein Files: The End of Trump’s Cover-Up?'
+  - bytes: 19776618
+    date: '2026-11-30T20:00:00+00:00'
+    file: media/the-rest-is-politics-us/82013dc33ffe.mp3
+    id: c83a6cf6-ece6-11f1-9d2d-771382ce336c
+    seconds: 2472
+    title: 247. Why Trump’s Jensen Huang Rescue Will Backfire
+  - bytes: 21267270
+    date: '2026-11-26T17:50:00+00:00'
+    file: media/the-rest-is-politics-us/871ecf8eed58.mp3
+    id: 2859b6ee-e988-11f1-82f4-57383eb58bee
+    seconds: 2658
+    title: '246. RFK Jr: The Man Who Brought Back Measles?'
