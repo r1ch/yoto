@@ -1,0 +1,20 @@
+---
+name: Friday Night Comedy
+slug: friday-night-comedy
+catchup: true
+date: '2026-12-04T00:00:00Z'
+episodes:
+- id: urn:bbc:podcast:p0prh0gw
+  title: The Naked Week 5. This week's The Naked Week has been replaced by a repeat
+    of Grand Designs
+  date: '2026-12-04T00:00:00Z'
+  path: /media/friday-night-comedy/13a363868b64.mp3
+  seconds: 1676
+  bytes: 13410093
+- id: urn:bbc:podcast:p0pq7t8y
+  title: The Naked Week 4. Brejoining the Brexit Brouhaha
+  date: '2026-11-27T00:00:00Z'
+  path: /media/friday-night-comedy/1d2deeade28c.mp3
+  seconds: 1668
+  bytes: 13349997
+---

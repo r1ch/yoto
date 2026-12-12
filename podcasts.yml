@@ -1,0 +1,25 @@
+# Shows for the Yoto. See README.md for the options.
+# RSS shows get advert removal (adcut.py) unless `ads: false`;
+# `trim` (seconds cut from the start) is only for anything it misses.
+bbc:
+  - name: "Friday Night Comedy"
+    slug: "friday-night-comedy"
+    pid: "p02pc9pj"
+
+  - name: "Strong Message Here"
+    slug: "strong-message-here"
+    pid: "m0024cp6"
+
+rss:
+  - name: "The Bugle"
+    slug: "the-bugle"
+    feed: "https://feeds.acast.com/public/shows/thebugle"
+  - name: "No Such Thing As A Fish"
+    slug: "no-such-thing-as-a-fish"
+    feed: "https://audioboom.com/channels/2399216.rss"
+  - name: "Private Eye"
+    slug: "private-eye"
+    feed: "https://audioboom.com/channels/5112392.rss"
+  - name: "The Rest Is Politics: US"
+    slug: "the-rest-is-politics-us"
+    feed: "https://feeds.megaphone.fm/GLT5336643697"

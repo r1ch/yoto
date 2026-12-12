@@ -1,0 +1,13 @@
+---
+name: Friday Night Comedy
+slug: friday-night-comedy
+catchup: false
+date: '2026-12-11T00:00:00Z'
+episodes:
+- id: urn:bbc:podcast:p0pssd54
+  title: The Naked Week 6. Licence Fee, Fi, Fo, Fum, I Smell The Blood Of Andy Burn-ham
+  date: '2026-12-11T00:00:00Z'
+  path: /media/friday-night-comedy/26bdf7b7a4b8.mp3
+  seconds: 1679
+  bytes: 13438893
+---

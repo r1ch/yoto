@@ -1,0 +1,345 @@
+friday-night-comedy:
+  checked: '2026-12-12T10:48:24+00:00'
+  episodes:
+  - bytes: 13438893
+    date: '2026-12-11T00:00:00Z'
+    file: media/friday-night-comedy/26bdf7b7a4b8.mp3
+    guid: urn:bbc:podcast:p0pssd54
+    id: urn:bbc:podcast:p0pssd54
+    seconds: 1679
+    title: The Naked Week 6. Licence Fee, Fi, Fo, Fum, I Smell The Blood Of Andy Burn-ham
+  - bytes: 13410093
+    date: '2026-12-04T00:00:00Z'
+    file: media/friday-night-comedy/13a363868b64.mp3
+    id: urn:bbc:podcast:p0prh0gw
+    seconds: 1676
+    title: The Naked Week 5. This week's The Naked Week has been replaced by a repeat
+      of Grand Designs
+  - bytes: 13349997
+    date: '2026-11-27T00:00:00Z'
+    file: media/friday-night-comedy/1d2deeade28c.mp3
+    id: urn:bbc:podcast:p0pq7t8y
+    seconds: 1668
+    title: The Naked Week 4. Brejoining the Brexit Brouhaha
+no-such-thing-as-a-fish:
+  checked: '2026-12-12T10:48:24+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 27556510
+    cuts:
+    - - 78.0
+      - 91.3
+      - repeat
+    - - 870.3
+      - 877.1
+      - repeat
+    - - 938.0
+      - 944.5
+      - repeat
+    - - 1831.3
+      - 1838.4
+      - repeat
+    - - 2707.7
+      - 2714.5
+      - repeat
+    - - 3409.6
+      - 3415.4
+      - repeat
+    - - 3490.8
+      - 3502.7
+      - repeat
+    date: '2026-12-10T23:57:00+00:00'
+    file: media/no-such-thing-as-a-fish/df968f88b1ea-cut2.mp3
+    guid: audioboom-01a260cc-ac49-77e3-b98c-85928b603c1f#cut2
+    id: audioboom-01a260cc-ac49-77e3-b98c-85928b603c1f
+    raw_seconds: 3502
+    seconds: 3444
+    title: No Such Thing As A Jungle On The ISS
+  - adcut: 2
+    bytes: 14443877
+    cuts:
+    - - 0.0
+      - 125.7
+      - repeat
+    - - 976.9
+      - 1094.1
+      - repeat
+    - - 2048.3
+      - 2060.3
+      - repeat
+    date: '2026-12-06T23:59:00+00:00'
+    file: media/no-such-thing-as-a-fish/fd1d90f7e898-cut2.mp3
+    guid: audioboom-01a240fa-a078-71ea-9c3c-06f812acb8bd#cut2
+    id: audioboom-01a240fa-a078-71ea-9c3c-06f812acb8bd
+    raw_seconds: 2060
+    seconds: 1805
+    title: 'Little Fish: Zing City'
+  - adcut: 2
+    bytes: 27053497
+    cuts:
+    - - 0.0
+      - 110.9
+      - repeat
+    - - 143.3
+      - 154.0
+      - repeat
+    - - 1057.3
+      - 1174.1
+      - repeat
+    - - 2077.8
+      - 2085.1
+      - repeat
+    - - 2893.9
+      - 3012.1
+      - repeat
+    - - 3657.5
+      - 3664.4
+      - repeat
+    - - 3752.7
+      - 3764.3
+      - repeat
+    date: '2026-12-03T23:55:00+00:00'
+    file: media/no-such-thing-as-a-fish/69e7dcd9da53-cut2.mp3
+    guid: audioboom-01a23d11-ec98-7827-8f31-067c671490cf#cut2
+    id: audioboom-01a23d11-ec98-7827-8f31-067c671490cf
+    raw_seconds: 3764
+    seconds: 3381
+    title: No Such Thing As A Naughty Swimming Train
+private-eye:
+  checked: '2026-12-12T10:48:24+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 19118959
+    cuts:
+    - - 0.0
+      - 3.7
+      - repeat
+    date: '2026-12-08T16:42:06+00:00'
+    file: media/private-eye/400351b331ed-cut2.mp3
+    guid: audioboom-01a25688-a813-78e6-bbc3-b842c794a655#cut2
+    id: audioboom-01a25688-a813-78e6-bbc3-b842c794a655
+    raw_seconds: 2393
+    seconds: 2389
+    title: '197: The Huang Trousers'
+  - adcut: 2
+    bytes: 17102306
+    cuts:
+    - - 0.0
+      - 3.7
+      - repeat
+    date: '2026-11-24T14:08:36+00:00'
+    file: media/private-eye/3360d7deaf48-cut2.mp3
+    guid: audioboom-01a20de3-179e-7aaa-a4a2-c7f3cdc0668a#cut2
+    id: audioboom-01a20de3-179e-7aaa-a4a2-c7f3cdc0668a
+    raw_seconds: 2141
+    seconds: 2137
+    title: '196: Stephen Miller: The ICE Man Cometh'
+  - adcut: 2
+    bytes: 18996079
+    cuts:
+    - - 0.0
+      - 3.7
+      - repeat
+    date: '2026-11-10T16:31:34+00:00'
+    file: media/private-eye/e58a19f7363e-cut2.mp3
+    guid: audioboom-01a1c64c-f52d-727c-a788-d253e645e2ff#cut2
+    id: audioboom-01a1c64c-f52d-727c-a788-d253e645e2ff
+    raw_seconds: 2378
+    seconds: 2374
+    title: '195: Branded'
+strong-message-here:
+  checked: '2026-12-12T10:48:24+00:00'
+  episodes:
+  - bytes: 13207341
+    date: '2026-12-10T00:00:00Z'
+    file: media/strong-message-here/0fe04a6810ea.mp3
+    id: urn:bbc:podcast:m00358gp
+    seconds: 1650
+    title: Is Elvis Still Alive? (with Natalie Haynes)
+  - bytes: 19810797
+    date: '2026-12-03T00:00:00Z'
+    file: media/strong-message-here/b51352b3ffbf.mp3
+    id: urn:bbc:podcast:m0034z6p
+    seconds: 2476
+    title: If It Ain't Broke (with Geoff Norcott)
+  - bytes: 15686061
+    date: '2026-11-26T00:00:00Z'
+    file: media/strong-message-here/f861e03a928e.mp3
+    id: urn:bbc:podcast:m0034mg8
+    seconds: 1960
+    title: He's My Friend! (with Stewart Lee and Cody Dahler)
+the-bugle:
+  checked: '2026-12-12T10:48:24+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 13778904
+    cuts:
+    - - 0.0
+      - 27.0
+      - repeat+cockerel
+    - - 74.9
+      - 307.1
+      - repeat
+    - - 435.0
+      - 440.5
+      - repeat
+    - - 870.3
+      - 873.8
+      - repeat
+    - - 1448.7
+      - 1452.8
+      - repeat
+    - - 1954.0
+      - 1959.4
+      - repeat
+    - - 2000.2
+      - 2007.9
+      - repeat
+    date: '2026-12-09T15:00:00+00:00'
+    file: media/the-bugle/76bf2d7d183d-cut2.mp3
+    guid: 6b195b11de06c3145c3eeb14#cut2
+    id: 6b195b11de06c3145c3eeb14
+    raw_seconds: 2007
+    seconds: 1722
+    title: Too Volcanically Unstoppable for our Regular Broadcast!
+  - adcut: 2
+    bytes: 24768096
+    cuts:
+    - - 0.0
+      - 27.1
+      - repeat+cockerel
+    - - 137.3
+      - 278.3
+      - repeat
+    - - 280.3
+      - 369.0
+      - repeat
+    - - 758.2
+      - 762.3
+      - repeat
+    - - 875.9
+      - 880.8
+      - repeat
+    - - 1542.1
+      - 1547.0
+      - repeat
+    - - 1914.1
+      - 1919.3
+      - repeat
+    - - 2829.7
+      - 2835.2
+      - repeat
+    - - 3377.5
+      - 3384.9
+      - repeat
+    date: '2026-12-02T14:00:00+00:00'
+    file: media/the-bugle/26dbd30385c7-cut2.mp3
+    guid: 6b100e1ac9423c726810578c#cut2
+    id: 6b100e1ac9423c726810578c
+    raw_seconds: 3384
+    seconds: 3095
+    title: The Longest Sentence in Bugle History! (400 episodes and still breaking
+      new records)
+  - adcut: 2
+    bytes: 21907583
+    cuts:
+    - - 0.0
+      - 26.9
+      - repeat+cockerel
+    - - 247.3
+      - 252.0
+      - repeat
+    - - 363.6
+      - 369.1
+      - repeat
+    - - 901.6
+      - 905.8
+      - repeat
+    - - 1302.2
+      - 1306.7
+      - repeat
+    - - 2302.4
+      - 2307.7
+      - repeat
+    - - 2629.0
+      - 2633.9
+      - repeat
+    date: '2026-11-26T12:00:00+00:00'
+    file: media/the-bugle/6a35ef3b5283-cut2.mp3
+    guid: 6b077569e1f92a03aaf00446#cut2
+    id: 6b077569e1f92a03aaf00446
+    raw_seconds: 2794
+    seconds: 2738
+    title: With Friends like Putin who Needs Enemies?
+the-rest-is-politics-us:
+  checked: '2026-12-12T10:48:24+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 21958992
+    cuts:
+    - - 95.0
+      - 153.9
+      - repeat
+    - - 184.0
+      - 189.8
+      - repeat
+    - - 1412.7
+      - 1419.4
+      - repeat
+    - - 2777.0
+      - 2802.6
+      - repeat
+    date: '2026-12-10T21:00:00+00:00'
+    file: media/the-rest-is-politics-us/2245ce3b6879-cut2.mp3
+    guid: 6d8106e2-f4bd-11f1-8929-4f4585831107#cut2
+    id: 6d8106e2-f4bd-11f1-8929-4f4585831107
+    raw_seconds: 2841
+    seconds: 2744
+    title: 250. Why Did Trump Just Lash Out at the Fed?
+  - adcut: 2
+    bytes: 17936553
+    cuts:
+    - - 35.5
+      - 213.2
+      - repeat
+    - - 1388.2
+      - 1393.1
+      - repeat
+    - - 1405.9
+      - 1473.5
+      - repeat
+    - - 2427.9
+      - 2432.1
+      - repeat
+    - - 2496.6
+      - 2557.1
+      - repeat
+    date: '2026-12-07T20:40:00+00:00'
+    file: media/the-rest-is-politics-us/69ecf38b3561-cut2.mp3
+    guid: fbdee10e-f263-11f1-9aca-2f32f153634a#cut2
+    id: fbdee10e-f263-11f1-9aca-2f32f153634a
+    raw_seconds: 2557
+    seconds: 2242
+    title: '249. Netanyahu and Trump’s Legacy: Has Israel Lost America?'
+  - adcut: 2
+    bytes: 15313232
+    cuts:
+    - - 35.7
+      - 240.6
+      - repeat
+    - - 990.0
+      - 994.5
+      - repeat
+    - - 1015.5
+      - 1082.6
+      - repeat
+    - - 2190.8
+      - 2294.0
+      - repeat
+    date: '2026-12-03T20:05:00+00:00'
+    file: media/the-rest-is-politics-us/be031f28386c-cut2.mp3
+    guid: 7ce92210-ef39-11f1-9a83-3bebae125eae#cut2
+    id: 7ce92210-ef39-11f1-9a83-3bebae125eae
+    raw_seconds: 2294
+    seconds: 1914
+    title: '248. The Epstein Files: The End of Trump’s Cover-Up?'
