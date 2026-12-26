@@ -1,0 +1,330 @@
+friday-night-comedy:
+  checked: '2026-12-26T00:43:07+00:00'
+  episodes:
+  - bytes: 13683885
+    date: '2026-12-25T00:00:00Z'
+    file: media/friday-night-comedy/a5a53e081c2c.mp3
+    guid: urn:bbc:podcast:p0pvlr42
+    id: urn:bbc:podcast:p0pvlr42
+    seconds: 1710
+    title: 'Dead Ringers Christmas Specials 2026: Ep 2. And The Bells Are Dead Ringers
+      Out For Christmas Day'
+  - bytes: 13535661
+    date: '2026-12-18T00:00:00Z'
+    file: media/friday-night-comedy/025b27df20e0.mp3
+    guid: urn:bbc:podcast:p0pv1c5v
+    id: urn:bbc:podcast:p0pv1c5v
+    seconds: 1691
+    title: 'Dead Ringers Christmas Specials 2026: Ep 1. Ding Dong Merrily Dead Ringers'
+  - bytes: 13438893
+    date: '2026-12-11T00:00:00Z'
+    file: media/friday-night-comedy/26bdf7b7a4b8.mp3
+    guid: urn:bbc:podcast:p0pssd54
+    id: urn:bbc:podcast:p0pssd54
+    seconds: 1679
+    title: The Naked Week 6. Licence Fee, Fi, Fo, Fum, I Smell The Blood Of Andy Burn-ham
+no-such-thing-as-a-fish:
+  checked: '2026-12-26T00:43:07+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 27120161
+    cuts:
+    - - 0.0
+      - 108.8
+      - repeat+dynamic
+    - - 933.7
+      - 1079.5
+      - repeat+dynamic
+    - - 1899.3
+      - 1905.5
+      - repeat
+    - - 2774.1
+      - 2919.2
+      - repeat+dynamic
+    - - 3726.2
+      - 3732.4
+      - repeat
+    - - 3797.8
+      - 3811.9
+      - repeat+dynamic
+    - - 3816.4
+      - 3932.0
+      - dynamic+repeat
+    date: '2026-12-24T23:58:00+00:00'
+    file: media/no-such-thing-as-a-fish/8ba19796808c-cut2.mp3
+    guid: audioboom-01a27a5a-96dd-716a-b348-6c99e2fcda99#cut2
+    id: audioboom-01a27a5a-96dd-716a-b348-6c99e2fcda99
+    raw_seconds: 3931
+    seconds: 3389
+    title: No Such Thing As Pumpkin Slippers
+  - adcut: 2
+    bytes: 15310515
+    cuts:
+    - - 0.0
+      - 121.6
+      - repeat+dynamic
+    - - 166.5
+      - 180.5
+      - repeat
+    - - 1120.9
+      - 1124.4
+      - repeat
+    - - 1178.4
+      - 1200.7
+      - dynamic
+    - - 1206.5
+      - 1311.2
+      - dynamic+repeat
+    - - 2180.0
+      - 2259.7
+      - repeat+dynamic
+    date: '2026-12-20T23:59:00+00:00'
+    file: media/no-such-thing-as-a-fish/1d26232c0d04-cut2.mp3
+    guid: audioboom-01a27ad9-1757-71c4-8739-2fa67d96da87#cut2
+    id: audioboom-01a27ad9-1757-71c4-8739-2fa67d96da87
+    raw_seconds: 2259
+    seconds: 1913
+    title: 'Little Fish: The Skittles-Packet-Eating Anna'
+  - adcut: 2
+    bytes: 28247397
+    cuts:
+    - - 0.0
+      - 80.7
+      - dynamic
+    - - 166.4
+      - 179.8
+      - repeat
+    - - 964.8
+      - 1081.8
+      - repeat+dynamic
+    - - 1966.4
+      - 1972.8
+      - repeat
+    - - 2742.5
+      - 2863.1
+      - repeat+dynamic
+    - - 3823.8
+      - 3830.7
+      - repeat
+    - - 3876.0
+      - 3988.1
+      - repeat+dynamic
+    date: '2026-12-17T23:58:00+00:00'
+    file: media/no-such-thing-as-a-fish/db9416628480-cut2.mp3
+    guid: audioboom-01a27a5a-bff2-7321-9034-27dbc711e3b8#cut2
+    id: audioboom-01a27a5a-bff2-7321-9034-27dbc711e3b8
+    raw_seconds: 3988
+    seconds: 3530
+    title: No Such Thing As Wading Through Hamsters
+private-eye:
+  checked: '2026-12-26T00:43:07+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 19118959
+    cuts:
+    - - 0.0
+      - 3.7
+      - repeat
+    date: '2026-12-08T16:42:06+00:00'
+    file: media/private-eye/400351b331ed-cut2.mp3
+    guid: audioboom-01a25688-a813-78e6-bbc3-b842c794a655#cut2
+    id: audioboom-01a25688-a813-78e6-bbc3-b842c794a655
+    raw_seconds: 2393
+    seconds: 2389
+    title: '197: The Huang Trousers'
+  - adcut: 2
+    bytes: 17102306
+    cuts:
+    - - 0.0
+      - 3.7
+      - repeat
+    date: '2026-11-24T14:08:36+00:00'
+    file: media/private-eye/3360d7deaf48-cut2.mp3
+    guid: audioboom-01a20de3-179e-7aaa-a4a2-c7f3cdc0668a#cut2
+    id: audioboom-01a20de3-179e-7aaa-a4a2-c7f3cdc0668a
+    raw_seconds: 2141
+    seconds: 2137
+    title: '196: Stephen Miller: The ICE Man Cometh'
+  - adcut: 2
+    bytes: 18996079
+    cuts:
+    - - 0.0
+      - 3.7
+      - repeat
+    date: '2026-11-10T16:31:34+00:00'
+    file: media/private-eye/e58a19f7363e-cut2.mp3
+    guid: audioboom-01a1c64c-f52d-727c-a788-d253e645e2ff#cut2
+    id: audioboom-01a1c64c-f52d-727c-a788-d253e645e2ff
+    raw_seconds: 2378
+    seconds: 2374
+    title: '195: Branded'
+strong-message-here:
+  checked: '2026-12-26T00:43:07+00:00'
+  episodes:
+  - bytes: 20174253
+    date: '2026-12-24T00:00:00Z'
+    file: media/strong-message-here/b8cc6fe69ccd.mp3
+    guid: urn:bbc:podcast:m0035txb
+    id: urn:bbc:podcast:m0035txb
+    seconds: 2521
+    title: Listeners' Strong Messages (with Stewart Lee and Natalie Haynes)
+  - bytes: 14694573
+    date: '2026-12-17T00:00:00Z'
+    file: media/strong-message-here/b73d5f251419.mp3
+    guid: urn:bbc:podcast:m0035jcn
+    id: urn:bbc:podcast:m0035jcn
+    seconds: 1836
+    title: No Suggestion of Wrongdoing (with Pierre Novellie)
+  - bytes: 13207341
+    date: '2026-12-10T00:00:00Z'
+    file: media/strong-message-here/0fe04a6810ea.mp3
+    id: urn:bbc:podcast:m00358gp
+    seconds: 1650
+    title: Is Elvis Still Alive? (with Natalie Haynes)
+the-bugle:
+  checked: '2026-12-26T00:43:07+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 18722316
+    cuts:
+    - - 0.0
+      - 13.6
+      - cockerel+repeat
+    - - 54.5
+      - 59.0
+      - repeat
+    - - 352.0
+      - 356.4
+      - repeat
+    - - 820.0
+      - 824.1
+      - repeat
+    - - 1584.2
+      - 1588.1
+      - repeat
+    - - 2370.9
+      - 2377.1
+      - repeat
+    date: '2026-12-23T16:00:00+00:00'
+    file: media/the-bugle/6d5ce94361cb-cut2.mp3
+    guid: 6b2be68743df548eba4e619f#cut2
+    id: 6b2be68743df548eba4e619f
+    raw_seconds: 2377
+    seconds: 2340
+    title: The Bugle's 2026 Highlights Part 1
+  - adcut: 2
+    bytes: 11082440
+    cuts:
+    - - 0.0
+      - 13.6
+      - cockerel+repeat
+    - - 1398.9
+      - 1406.6
+      - repeat
+    date: '2026-12-17T08:00:00+00:00'
+    file: media/the-bugle/054ee01a54b5-cut2.mp3
+    guid: 6b232faf9aef70a9101ee439#cut2
+    id: 6b232faf9aef70a9101ee439
+    raw_seconds: 1406
+    seconds: 1385
+    title: The Bugle Hot Potato 2026…
+  - adcut: 2
+    bytes: 13778904
+    cuts:
+    - - 0.0
+      - 27.0
+      - repeat+cockerel
+    - - 74.9
+      - 307.1
+      - repeat
+    - - 435.0
+      - 440.5
+      - repeat
+    - - 870.3
+      - 873.8
+      - repeat
+    - - 1448.7
+      - 1452.8
+      - repeat
+    - - 1954.0
+      - 1959.4
+      - repeat
+    - - 2000.2
+      - 2007.9
+      - repeat
+    date: '2026-12-09T15:00:00+00:00'
+    file: media/the-bugle/76bf2d7d183d-cut2.mp3
+    guid: 6b195b11de06c3145c3eeb14#cut2
+    id: 6b195b11de06c3145c3eeb14
+    raw_seconds: 2007
+    seconds: 1722
+    title: Too Volcanically Unstoppable for our Regular Broadcast!
+the-rest-is-politics-us:
+  checked: '2026-12-26T00:43:07+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 17106277
+    cuts:
+    - - 52.2
+      - 117.0
+      - repeat
+    - - 1201.6
+      - 1237.0
+      - repeat
+    - - 2238.6
+      - 2298.0
+      - repeat
+    date: '2026-12-21T20:45:00+00:00'
+    file: media/the-rest-is-politics-us/9a08df94e79a-cut2.mp3
+    guid: 11ea0b7a-fd60-11f1-a013-07dd9be9d16f#cut2
+    id: 11ea0b7a-fd60-11f1-a013-07dd9be9d16f
+    raw_seconds: 2298
+    seconds: 2138
+    title: '253. Mocked By MAGA: Is JD Vance Finished?'
+  - adcut: 2
+    bytes: 16790927
+    cuts:
+    - - 43.2
+      - 110.5
+      - repeat
+    - - 1145.9
+      - 1150.4
+      - repeat
+    - - 1210.9
+      - 1218.2
+      - repeat
+    - - 2178.0
+      - 2237.3
+      - repeat
+    date: '2026-12-18T14:00:00+00:00'
+    file: media/the-rest-is-politics-us/545d50d86226-cut2.mp3
+    guid: 7514fa2e-fad2-11f1-9c80-777af16d17b4#cut2
+    id: 7514fa2e-fad2-11f1-9c80-777af16d17b4
+    raw_seconds: 2237
+    seconds: 2098
+    title: 252. The Epstein Files Might Have Finally Ruined Trump
+  - adcut: 2
+    bytes: 19902006
+    cuts:
+    - - 38.3
+      - 236.9
+      - repeat
+    - - 1535.0
+      - 1539.9
+      - repeat
+    - - 1695.4
+      - 1701.1
+      - repeat
+    - - 2642.1
+      - 2646.6
+      - repeat
+    - - 2701.5
+      - 2766.4
+      - repeat
+    date: '2026-12-14T20:30:00+00:00'
+    file: media/the-rest-is-politics-us/6600dd50986a-cut2.mp3
+    guid: 2ab0c5b2-f7d5-11f1-8286-db040d33ba34#cut2
+    id: 2ab0c5b2-f7d5-11f1-8286-db040d33ba34
+    raw_seconds: 2766
+    seconds: 2487
+    title: 251. JD Vance’s Unexpected Warning To America’s Rich

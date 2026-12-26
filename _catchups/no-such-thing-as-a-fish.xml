@@ -1,0 +1,19 @@
+---
+name: No Such Thing As A Fish
+slug: no-such-thing-as-a-fish
+catchup: true
+date: '2026-12-20T23:59:00+00:00'
+episodes:
+- id: audioboom-01a27ad9-1757-71c4-8739-2fa67d96da87#cut2
+  title: 'Little Fish: The Skittles-Packet-Eating Anna'
+  date: '2026-12-20T23:59:00+00:00'
+  path: /media/no-such-thing-as-a-fish/1d26232c0d04-cut2.mp3
+  seconds: 1913
+  bytes: 15310515
+- id: audioboom-01a27a5a-bff2-7321-9034-27dbc711e3b8#cut2
+  title: No Such Thing As Wading Through Hamsters
+  date: '2026-12-17T23:58:00+00:00'
+  path: /media/no-such-thing-as-a-fish/db9416628480-cut2.mp3
+  seconds: 3530
+  bytes: 28247397
+---

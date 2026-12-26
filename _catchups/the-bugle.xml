@@ -1,0 +1,19 @@
+---
+name: The Bugle
+slug: the-bugle
+catchup: true
+date: '2026-12-17T08:00:00+00:00'
+episodes:
+- id: 6b232faf9aef70a9101ee439#cut2
+  title: The Bugle Hot Potato 2026…
+  date: '2026-12-17T08:00:00+00:00'
+  path: /media/the-bugle/054ee01a54b5-cut2.mp3
+  seconds: 1385
+  bytes: 11082440
+- id: 6b195b11de06c3145c3eeb14#cut2
+  title: Too Volcanically Unstoppable for our Regular Broadcast!
+  date: '2026-12-09T15:00:00+00:00'
+  path: /media/the-bugle/76bf2d7d183d-cut2.mp3
+  seconds: 1722
+  bytes: 13778904
+---
