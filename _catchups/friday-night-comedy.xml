@@ -1,0 +1,20 @@
+---
+name: Friday Night Comedy
+slug: friday-night-comedy
+catchup: true
+date: '2026-12-25T00:00:00Z'
+episodes:
+- id: urn:bbc:podcast:p0pvlr42
+  title: 'Dead Ringers Christmas Specials 2026: Ep 2. And The Bells Are Dead Ringers
+    Out For Christmas Day'
+  date: '2026-12-25T00:00:00Z'
+  path: /media/friday-night-comedy/a5a53e081c2c.mp3
+  seconds: 1710
+  bytes: 13683885
+- id: urn:bbc:podcast:p0pv1c5v
+  title: 'Dead Ringers Christmas Specials 2026: Ep 1. Ding Dong Merrily Dead Ringers'
+  date: '2026-12-18T00:00:00Z'
+  path: /media/friday-night-comedy/025b27df20e0.mp3
+  seconds: 1691
+  bytes: 13535661
+---

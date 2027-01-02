@@ -1,0 +1,13 @@
+---
+name: Friday Night Comedy
+slug: friday-night-comedy
+catchup: false
+date: '2027-01-01T00:00:00Z'
+episodes:
+- id: urn:bbc:podcast:p0ptzpxw
+  title: The Best of The News Quiz 2026
+  date: '2027-01-01T00:00:00Z'
+  path: /media/friday-night-comedy/8404b56cb61d.mp3
+  seconds: 1699
+  bytes: 13595757
+---

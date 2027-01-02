@@ -1,0 +1,19 @@
+---
+name: The Bugle
+slug: the-bugle
+catchup: true
+date: '2026-12-23T16:00:00+00:00'
+episodes:
+- id: 6b2be68743df548eba4e619f#cut2
+  title: The Bugle's 2026 Highlights Part 1
+  date: '2026-12-23T16:00:00+00:00'
+  path: /media/the-bugle/6d5ce94361cb-cut2.mp3
+  seconds: 2340
+  bytes: 18722316
+- id: 6b232faf9aef70a9101ee439#cut2
+  title: The Bugle Hot Potato 2026…
+  date: '2026-12-17T08:00:00+00:00'
+  path: /media/the-bugle/054ee01a54b5-cut2.mp3
+  seconds: 1385
+  bytes: 11082440
+---

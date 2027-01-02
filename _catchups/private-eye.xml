@@ -1,0 +1,19 @@
+---
+name: Private Eye
+slug: private-eye
+catchup: true
+date: '2026-12-29T08:30:00+00:00'
+episodes:
+- id: audioboom-01a2891f-43ef-7356-b838-5e721171daa4#cut2
+  title: '199: Private Eye''s Quiz Of 2026'
+  date: '2026-12-29T08:30:00+00:00'
+  path: /media/private-eye/c0a46619a353-cut2.mp3
+  seconds: 1779
+  bytes: 14236461
+- id: audioboom-01a25688-a813-78e6-bbc3-b842c794a655#cut2
+  title: '197: The Huang Trousers'
+  date: '2026-12-08T16:42:06+00:00'
+  path: /media/private-eye/400351b331ed-cut2.mp3
+  seconds: 2389
+  bytes: 19118959
+---

@@ -1,0 +1,304 @@
+friday-night-comedy:
+  checked: '2027-01-02T01:45:33+00:00'
+  episodes:
+  - bytes: 13595757
+    date: '2027-01-01T00:00:00Z'
+    file: media/friday-night-comedy/8404b56cb61d.mp3
+    guid: urn:bbc:podcast:p0ptzpxw
+    id: urn:bbc:podcast:p0ptzpxw
+    seconds: 1699
+    title: The Best of The News Quiz 2026
+  - bytes: 13683885
+    date: '2026-12-25T00:00:00Z'
+    file: media/friday-night-comedy/a5a53e081c2c.mp3
+    guid: urn:bbc:podcast:p0pvlr42
+    id: urn:bbc:podcast:p0pvlr42
+    seconds: 1710
+    title: 'Dead Ringers Christmas Specials 2026: Ep 2. And The Bells Are Dead Ringers
+      Out For Christmas Day'
+  - bytes: 13535661
+    date: '2026-12-18T00:00:00Z'
+    file: media/friday-night-comedy/025b27df20e0.mp3
+    guid: urn:bbc:podcast:p0pv1c5v
+    id: urn:bbc:podcast:p0pv1c5v
+    seconds: 1691
+    title: 'Dead Ringers Christmas Specials 2026: Ep 1. Ding Dong Merrily Dead Ringers'
+no-such-thing-as-a-fish:
+  checked: '2027-01-02T01:45:33+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 25549053
+    cuts:
+    - - 0.0
+      - 11.6
+      - repeat
+    - - 796.0
+      - 837.9
+      - repeat+dynamic
+    - - 1666.4
+      - 1672.3
+      - repeat
+    - - 2328.8
+      - 2373.9
+      - repeat+dynamic
+    - - 3223.9
+      - 3230.1
+      - repeat
+    - - 3304.5
+      - 3315.5
+      - repeat
+    date: '2026-12-31T23:55:00+00:00'
+    file: media/no-such-thing-as-a-fish/7db3f63fe9a8-cut2.mp3
+    guid: audioboom-01a283cf-f508-7dfa-b652-4eb19d55e41f#cut2
+    id: audioboom-01a283cf-f508-7dfa-b652-4eb19d55e41f
+    raw_seconds: 3315
+    seconds: 3193
+    title: No Such Thing As Helpers In Your Bod
+  - adcut: 2
+    bytes: 15102372
+    cuts:
+    - - 0.0
+      - 129.0
+      - repeat+dynamic
+    - - 1015.9
+      - 1251.0
+      - repeat+dynamic
+    - - 2251.9
+      - 2422.9
+      - repeat+dynamic
+    date: '2026-12-27T23:58:00+00:00'
+    file: media/no-such-thing-as-a-fish/a926f506dd67-cut2.mp3
+    guid: audioboom-01a27aec-3649-77ca-a89d-78342383aa0c#cut2
+    id: audioboom-01a27aec-3649-77ca-a89d-78342383aa0c
+    raw_seconds: 2422
+    seconds: 1887
+    title: 'Little Fish: Whee, Madam, Whee'
+  - adcut: 2
+    bytes: 27120161
+    cuts:
+    - - 0.0
+      - 108.8
+      - repeat+dynamic
+    - - 933.7
+      - 1079.5
+      - repeat+dynamic
+    - - 1899.3
+      - 1905.5
+      - repeat
+    - - 2774.1
+      - 2919.2
+      - repeat+dynamic
+    - - 3726.2
+      - 3732.4
+      - repeat
+    - - 3797.8
+      - 3811.9
+      - repeat+dynamic
+    - - 3816.4
+      - 3932.0
+      - dynamic+repeat
+    date: '2026-12-24T23:58:00+00:00'
+    file: media/no-such-thing-as-a-fish/8ba19796808c-cut2.mp3
+    guid: audioboom-01a27a5a-96dd-716a-b348-6c99e2fcda99#cut2
+    id: audioboom-01a27a5a-96dd-716a-b348-6c99e2fcda99
+    raw_seconds: 3931
+    seconds: 3389
+    title: No Such Thing As Pumpkin Slippers
+private-eye:
+  checked: '2027-01-02T01:45:33+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 24736365
+    cuts:
+    - - 0.0
+      - 3.7
+      - repeat
+    date: '2026-12-29T08:30:00+00:00'
+    file: media/private-eye/c27502a67ce1-cut2.mp3
+    guid: audioboom-01a28b3c-8799-7cc4-9a5a-160c232868b5#cut2
+    id: audioboom-01a28b3c-8799-7cc4-9a5a-160c232868b5
+    raw_seconds: 3095
+    seconds: 3091
+    title: '198: Private Eye In The West End'
+  - adcut: 2
+    bytes: 14236461
+    cuts:
+    - - 0.0
+      - 3.7
+      - repeat
+    date: '2026-12-29T08:30:00+00:00'
+    file: media/private-eye/c0a46619a353-cut2.mp3
+    guid: audioboom-01a2891f-43ef-7356-b838-5e721171daa4#cut2
+    id: audioboom-01a2891f-43ef-7356-b838-5e721171daa4
+    raw_seconds: 1783
+    seconds: 1779
+    title: '199: Private Eye''s Quiz Of 2026'
+  - adcut: 2
+    bytes: 19118959
+    cuts:
+    - - 0.0
+      - 3.7
+      - repeat
+    date: '2026-12-08T16:42:06+00:00'
+    file: media/private-eye/400351b331ed-cut2.mp3
+    guid: audioboom-01a25688-a813-78e6-bbc3-b842c794a655#cut2
+    id: audioboom-01a25688-a813-78e6-bbc3-b842c794a655
+    raw_seconds: 2393
+    seconds: 2389
+    title: '197: The Huang Trousers'
+strong-message-here:
+  checked: '2027-01-02T01:45:33+00:00'
+  episodes:
+  - bytes: 14323629
+    date: '2026-12-31T00:00:00Z'
+    file: media/strong-message-here/1b8d0cd88318.mp3
+    guid: urn:bbc:podcast:m0035v0k
+    id: urn:bbc:podcast:m0035v0k
+    seconds: 1790
+    title: Words of the Year 2026 (with Natalie Haynes and Stewart Lee)
+  - bytes: 20174253
+    date: '2026-12-24T00:00:00Z'
+    file: media/strong-message-here/b8cc6fe69ccd.mp3
+    guid: urn:bbc:podcast:m0035txb
+    id: urn:bbc:podcast:m0035txb
+    seconds: 2521
+    title: Listeners' Strong Messages (with Stewart Lee and Natalie Haynes)
+  - bytes: 14694573
+    date: '2026-12-17T00:00:00Z'
+    file: media/strong-message-here/b73d5f251419.mp3
+    guid: urn:bbc:podcast:m0035jcn
+    id: urn:bbc:podcast:m0035jcn
+    seconds: 1836
+    title: No Suggestion of Wrongdoing (with Pierre Novellie)
+the-bugle:
+  checked: '2027-01-02T01:45:33+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 20757777
+    cuts:
+    - - 0.0
+      - 13.6
+      - cockerel+repeat
+    - - 53.9
+      - 59.0
+      - repeat
+    - - 584.3
+      - 588.3
+      - repeat
+    - - 1394.9
+      - 1399.4
+      - repeat
+    - - 2621.9
+      - 2630.4
+      - repeat
+    date: '2026-12-30T16:00:00+00:00'
+    file: media/the-bugle/f99bb39b3b79-cut2.mp3
+    guid: 6b2bf17443df548eba4e61a1#cut2
+    id: 6b2bf17443df548eba4e61a1
+    raw_seconds: 2630
+    seconds: 2594
+    title: The Bugle's 2026 Highlights Part 2
+  - adcut: 2
+    bytes: 18722316
+    cuts:
+    - - 0.0
+      - 13.6
+      - cockerel+repeat
+    - - 54.5
+      - 59.0
+      - repeat
+    - - 352.0
+      - 356.4
+      - repeat
+    - - 820.0
+      - 824.1
+      - repeat
+    - - 1584.2
+      - 1588.1
+      - repeat
+    - - 2370.9
+      - 2377.1
+      - repeat
+    date: '2026-12-23T16:00:00+00:00'
+    file: media/the-bugle/6d5ce94361cb-cut2.mp3
+    guid: 6b2be68743df548eba4e619f#cut2
+    id: 6b2be68743df548eba4e619f
+    raw_seconds: 2377
+    seconds: 2340
+    title: The Bugle's 2026 Highlights Part 1
+  - adcut: 2
+    bytes: 11082440
+    cuts:
+    - - 0.0
+      - 13.6
+      - cockerel+repeat
+    - - 1398.9
+      - 1406.6
+      - repeat
+    date: '2026-12-17T08:00:00+00:00'
+    file: media/the-bugle/054ee01a54b5-cut2.mp3
+    guid: 6b232faf9aef70a9101ee439#cut2
+    id: 6b232faf9aef70a9101ee439
+    raw_seconds: 1406
+    seconds: 1385
+    title: The Bugle Hot Potato 2026…
+the-rest-is-politics-us:
+  checked: '2027-01-02T01:45:33+00:00'
+  episodes:
+  - adcut: 2
+    bytes: 19185624
+    cuts:
+    - - 20.3
+      - 87.4
+      - repeat
+    - - 1062.1
+      - 1128.5
+      - repeat
+    - - 2531.6
+      - 2544.2
+      - repeat
+    date: '2026-12-28T18:20:00+00:00'
+    file: media/the-rest-is-politics-us/bf605d2ecb28-cut2.mp3
+    guid: c30a1998-02da-11f2-a264-0f539802580c#cut2
+    id: c30a1998-02da-11f2-a264-0f539802580c
+    raw_seconds: 2544
+    seconds: 2398
+    title: '255. TRUMP STRIKES CUBA: What Happens Next?'
+  - adcut: 2
+    bytes: 16120102
+    cuts:
+    - - 40.3
+      - 237.9
+      - repeat+dynamic
+    - - 1204.9
+      - 1271.2
+      - repeat
+    - - 2278.9
+      - 2284.1
+      - repeat
+    date: '2026-12-28T05:00:00+00:00'
+    file: media/the-rest-is-politics-us/982fb04f0900-cut2.mp3
+    guid: 00e5f932-fa19-11f1-a641-03dd69205599#cut2
+    id: 00e5f932-fa19-11f1-a641-03dd69205599
+    raw_seconds: 2284
+    seconds: 2014
+    title: 254. The Moments That Turned America Against Trump
+  - adcut: 2
+    bytes: 17106277
+    cuts:
+    - - 52.2
+      - 117.0
+      - repeat
+    - - 1201.6
+      - 1237.0
+      - repeat
+    - - 2238.6
+      - 2298.0
+      - repeat
+    date: '2026-12-21T20:45:00+00:00'
+    file: media/the-rest-is-politics-us/9a08df94e79a-cut2.mp3
+    guid: 11ea0b7a-fd60-11f1-a013-07dd9be9d16f#cut2
+    id: 11ea0b7a-fd60-11f1-a013-07dd9be9d16f
+    raw_seconds: 2298
+    seconds: 2138
+    title: '253. Mocked By MAGA: Is JD Vance Finished?'
